@@ -1,7 +1,7 @@
 # Fintech Threat Modeling – Revolut Case Study
 
 ## Overview
-This project presents a complete threat model of a modern fintech mobile banking application inspired by Revolut.
+This project presents a complete threat model of Revolut mobile banking application.
 
 ## Objectives
 - Identify security threats
@@ -32,5 +32,5 @@ This project presents a complete threat model of a modern fintech mobile banking
 - Role-based access control
 
 ## Author
-Your Name
+Okonkwo Anthony
 Cybersecurity & Fintech Security Enthusiast
